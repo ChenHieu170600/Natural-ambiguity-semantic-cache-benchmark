@@ -1,0 +1,15 @@
+# Versions were not recorded during the original runs; names only.
+numpy
+scipy
+scikit-learn
+pandas
+matplotlib
+torch
+transformers
+sentence-transformers
+huggingface_hub
+rank_bm25
+requests
+laya
+# GPU scoring scripts (box_*.py) only:
+vllm

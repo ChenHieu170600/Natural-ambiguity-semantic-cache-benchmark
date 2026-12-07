@@ -1,0 +1,109 @@
+{
+ "n": 300,
+ "arms": {
+  "fresh_rag": {
+   "str_em": 0.2218,
+   "str_em_ci": [
+    0.1877,
+    0.2577
+   ],
+   "disambig_f1": 0.2143,
+   "rouge_l": 0.2798,
+   "dr": 0.2449,
+   "tokens_per_q": 409.6,
+   "cost_vs_fresh": 1.0,
+   "fresh_rag_share": 1.0,
+   "str_em_full": 0.2176,
+   "str_em_partial": 0.2269
+  },
+  "reuse_nearest": {
+   "str_em": 0.1478,
+   "str_em_ci": [
+    0.1232,
+    0.1742
+   ],
+   "disambig_f1": 0.1985,
+   "rouge_l": 0.069,
+   "dr": 0.117,
+   "tokens_per_q": 0.0,
+   "cost_vs_fresh": 0.0,
+   "fresh_rag_share": 0.0,
+   "str_em_full": 0.1288,
+   "str_em_partial": 0.1703
+  },
+  "safe_yesno": {
+   "str_em": 0.2133,
+   "str_em_ci": [
+    0.18,
+    0.2472
+   ],
+   "disambig_f1": 0.2102,
+   "rouge_l": 0.2501,
+   "dr": 0.2293,
+   "tokens_per_q": 349.0,
+   "cost_vs_fresh": 0.8519,
+   "fresh_rag_share": 0.8567,
+   "str_em_full": 0.2101,
+   "str_em_partial": 0.2172
+  },
+  "naive_compose": {
+   "str_em": 0.2443,
+   "str_em_ci": [
+    0.2105,
+    0.2784
+   ],
+   "disambig_f1": 0.2639,
+   "rouge_l": 0.3105,
+   "dr": 0.2862,
+   "tokens_per_q": 270.0,
+   "cost_vs_fresh": 0.6592,
+   "fresh_rag_share": 0.0,
+   "str_em_full": 0.242,
+   "str_em_partial": 0.247
+  },
+  "ours": {
+   "str_em": 0.2228,
+   "str_em_ci": [
+    0.1887,
+    0.2579
+   ],
+   "disambig_f1": 0.2296,
+   "rouge_l": 0.2818,
+   "dr": 0.2544,
+   "tokens_per_q": 496.5,
+   "cost_vs_fresh": 1.2122,
+   "fresh_rag_share": 0.8333,
+   "str_em_full": 0.2193,
+   "str_em_partial": 0.2269
+  },
+  "oracle_compose": {
+   "str_em": 0.2586,
+   "str_em_ci": [
+    0.2246,
+    0.2936
+   ],
+   "disambig_f1": 0.2712,
+   "rouge_l": 0.3042,
+   "dr": 0.2872,
+   "tokens_per_q": 221.8,
+   "cost_vs_fresh": 0.5414,
+   "fresh_rag_share": 0.0,
+   "str_em_full": 0.2582,
+   "str_em_partial": 0.259
+  }
+ },
+ "ours_minus_naive_str_em": {
+  "diff": -0.0215,
+  "ci95": [
+   -0.0473,
+   0.0043
+  ]
+ },
+ "coverage_check": {
+  "truly_covered_share": 0.3967,
+  "composed_share": 0.1667,
+  "composed_when_not_covered": 22,
+  "fallback_when_covered": 91
+ },
+ "verdict": "FAIL"
+}

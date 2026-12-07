@@ -1,0 +1,103 @@
+{
+ "n": {
+  "asqa_facet": 4031,
+  "cliffs_paraphrase": 15030,
+  "cliffs_aspect": 2509
+ },
+ "models": {
+  "sentence-transformers/all-MiniLM-L6-v2": {
+   "median": {
+    "asqa_facet": 0.8841865062713623,
+    "cliffs_paraphrase": 0.9189951419830322,
+    "cliffs_aspect": 0.7471315264701843
+   },
+   "fixed": {
+    "0.8": {
+     "paraphrase_served": 0.8768463073852295,
+     "asqa_facet_unsafe": 0.7777226494666336,
+     "cliffs_aspect_unsafe": 0.3148664806695895
+    },
+    "0.85": {
+     "paraphrase_served": 0.7848303393213573,
+     "asqa_facet_unsafe": 0.6311089059786653,
+     "cliffs_aspect_unsafe": 0.15185332801913112
+    },
+    "0.9": {
+     "paraphrase_served": 0.605189620758483,
+     "asqa_facet_unsafe": 0.4269412056561647,
+     "cliffs_aspect_unsafe": 0.05261060183339976
+    },
+    "0.95": {
+     "paraphrase_served": 0.27112441783100466,
+     "asqa_facet_unsafe": 0.17117340610270404,
+     "cliffs_aspect_unsafe": 0.006377042646472699
+    }
+   },
+   "matched": {
+    "0.5": {
+     "threshold": 0.919,
+     "asqa_facet_unsafe": 0.3289506325973704,
+     "cliffs_aspect_unsafe": 0.031088082901554404
+    },
+    "0.7": {
+     "threshold": 0.878,
+     "asqa_facet_unsafe": 0.5286529397171917,
+     "cliffs_aspect_unsafe": 0.09007572738142686
+    },
+    "0.9": {
+     "threshold": 0.782,
+     "asqa_facet_unsafe": 0.814190027288514,
+     "cliffs_aspect_unsafe": 0.37584695097648463
+    }
+   }
+  },
+  "BAAI/bge-small-en-v1.5": {
+   "median": {
+    "asqa_facet": 0.8788158893585205,
+    "cliffs_paraphrase": 0.9488154053688049,
+    "cliffs_aspect": 0.8457739353179932
+   },
+   "fixed": {
+    "0.8": {
+     "paraphrase_served": 0.9794411177644711,
+     "asqa_facet_unsafe": 0.8635574299181344,
+     "cliffs_aspect_unsafe": 0.7393383818254284
+    },
+    "0.85": {
+     "paraphrase_served": 0.9421157684630739,
+     "asqa_facet_unsafe": 0.6685685934011412,
+     "cliffs_aspect_unsafe": 0.47269828616978876
+    },
+    "0.9": {
+     "paraphrase_served": 0.8248835662009315,
+     "asqa_facet_unsafe": 0.3817911188290747,
+     "cliffs_aspect_unsafe": 0.20167397369469908
+    },
+    "0.95": {
+     "paraphrase_served": 0.48809048569527613,
+     "asqa_facet_unsafe": 0.11188290746712974,
+     "cliffs_aspect_unsafe": 0.03547229972100439
+    }
+   },
+   "matched": {
+    "0.5": {
+     "threshold": 0.949,
+     "asqa_facet_unsafe": 0.1185809972711486,
+     "cliffs_aspect_unsafe": 0.038262255878836186
+    },
+    "0.7": {
+     "threshold": 0.924,
+     "asqa_facet_unsafe": 0.2532870255519722,
+     "cliffs_aspect_unsafe": 0.10083698684734954
+    },
+    "0.9": {
+     "threshold": 0.875,
+     "asqa_facet_unsafe": 0.5217067725130241,
+     "cliffs_aspect_unsafe": 0.33080908728577124
+    }
+   }
+  }
+ },
+ "primary_unsafe_rate": 0.5286529397171917,
+ "decision": "GO"
+}

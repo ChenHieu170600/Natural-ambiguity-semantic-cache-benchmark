@@ -1,0 +1,19 @@
+{
+  "url": "https://en.wikipedia.org/w/index.php?title=Wikipedia:Lists_of_common_misspellings/For_machines&action=raw",
+  "license": "CC BY-SA 4.0",
+  "retrieved_utc": "2026-11-10T08:43:07.257802+00:00",
+  "raw_sha256": "3b6a9290e5aaad968da7ec769a5174adb45247688ef7ae097fd2dd80237a3050",
+  "accepted_pairs": 4052,
+  "corrections": 2919,
+  "counts": {
+    "asqa": {
+      "items": 13650,
+      "changed": 11198
+    },
+    "ambig": {
+      "items": 9209,
+      "changed": 7489
+    }
+  },
+  "smoke_limit": null
+}

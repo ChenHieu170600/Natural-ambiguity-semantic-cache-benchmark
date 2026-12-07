@@ -1,0 +1,1118 @@
+{
+  "design": {
+    "zipf_alpha": 1.0,
+    "request_multiplier": 20,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "bootstrap_replicates": 2000
+  },
+  "results": {
+    "asqa": {
+      "clean": {
+        "cascade": {
+          "calibration": {
+            "params": [
+              0.00915235,
+              0.99626198,
+              1.0
+            ],
+            "calib_para_reuse": 0.79340484,
+            "calib_wrong": 0.02150334,
+            "calib_judge_calls": 0.17377386,
+            "feasible": true
+          },
+          "test": {
+            "all_wrong": 0.0082503,
+            "all_reuse": 0.7568478,
+            "first_wrong": 0.00622499,
+            "first_reuse": 0.81322691,
+            "all_wrong_ci95": [
+              0.00237436,
+              0.01784796
+            ],
+            "first_wrong_ci95": [
+              0.0033543,
+              0.00951087
+            ]
+          },
+          "verdict_vs_cascade": "reference",
+          "first_verdict_vs_cascade": "reference"
+        },
+        "vcache_minilm": {
+          "calibration": {
+            "delta": 0.5,
+            "calib_para_reuse": 0.51922171,
+            "calib_wrong": 0.42148001,
+            "calib_exploration_rate": 0.52604783,
+            "fit_calls": 268134,
+            "seconds": 16.35916984,
+            "feasible": false
+          },
+          "test": {
+            "all_wrong": 0.42928465,
+            "all_reuse": 0.57274173,
+            "first_wrong": 0.16007114,
+            "first_reuse": 0.14047891,
+            "all_wrong_ci95": [
+              0.38554207,
+              0.46951838
+            ],
+            "first_wrong_ci95": [
+              0.14803452,
+              0.17208511
+            ],
+            "fit_calls": 524349,
+            "seconds": 29.46599377
+          },
+          "paired_wrong_minus_cascade_ci95": [
+            0.3754109941420388,
+            0.46268896222935746
+          ],
+          "first_paired_wrong_minus_cascade_ci95": [
+            0.14085918854415272,
+            0.1665929203539823
+          ],
+          "verdict_vs_cascade": "cascade_better",
+          "first_verdict_vs_cascade": "cascade_better"
+        },
+        "krites_minilm": {
+          "calibration": {
+            "params": [
+              0.99737191,
+              0.99999934
+            ],
+            "calib_para_reuse": 0.70957884,
+            "calib_wrong": 0.03870937,
+            "calib_background_judge_calls": 0.62518146,
+            "feasible": true
+          },
+          "test": {
+            "all_wrong": 0.0111901,
+            "all_reuse": 0.81149409,
+            "first_wrong": 0.00088928,
+            "first_reuse": 0.0,
+            "all_wrong_ci95": [
+              0.0056801,
+              0.0201283
+            ],
+            "first_wrong_ci95": [
+              0.0,
+              0.00228519
+            ]
+          },
+          "paired_wrong_minus_cascade_ci95": [
+            -0.0013850219095535733,
+            0.006722608180393939
+          ],
+          "first_paired_wrong_minus_cascade_ci95": [
+            -0.008953817153628653,
+            -0.002132701421800948
+          ],
+          "verdict_vs_cascade": "inconclusive",
+          "first_verdict_vs_cascade": "baseline_better"
+        },
+        "vcache_bge_small": {
+          "calibration": {
+            "delta": 0.5,
+            "calib_para_reuse": 0.6151106,
+            "calib_wrong": 0.52522303,
+            "calib_exploration_rate": 0.43297881,
+            "fit_calls": 317584,
+            "seconds": 13.95298742,
+            "feasible": false
+          },
+          "test": {
+            "all_wrong": 0.52732311,
+            "all_reuse": 0.68306934,
+            "first_wrong": 0.18657181,
+            "first_reuse": 0.17049031,
+            "all_wrong_ci95": [
+              0.48523739,
+              0.56184234
+            ],
+            "first_wrong_ci95": [
+              0.17417661,
+              0.19837332
+            ],
+            "fit_calls": 621685,
+            "seconds": 25.41909857
+          },
+          "paired_wrong_minus_cascade_ci95": [
+            0.4738238951231154,
+            0.5546456387186225
+          ],
+          "first_paired_wrong_minus_cascade_ci95": [
+            0.16707089552238805,
+            0.19247583018074824
+          ],
+          "verdict_vs_cascade": "cascade_better",
+          "first_verdict_vs_cascade": "cascade_better"
+        },
+        "krites_bge_small": {
+          "calibration": {
+            "params": [
+              0.99637651,
+              0.99999934
+            ],
+            "calib_para_reuse": 0.70959993,
+            "calib_wrong": 0.03870937,
+            "calib_background_judge_calls": 0.62517097,
+            "feasible": true
+          },
+          "test": {
+            "all_wrong": 0.01094999,
+            "all_reuse": 0.81168399,
+            "first_wrong": 0.00088928,
+            "first_reuse": 0.00068415,
+            "all_wrong_ci95": [
+              0.00551965,
+              0.02002592
+            ],
+            "first_wrong_ci95": [
+              0.0,
+              0.00228728
+            ]
+          },
+          "paired_wrong_minus_cascade_ci95": [
+            -0.0015936063787002977,
+            0.0064061909496529144
+          ],
+          "first_paired_wrong_minus_cascade_ci95": [
+            -0.008575197889182058,
+            -0.0023305084745762713
+          ],
+          "verdict_vs_cascade": "inconclusive",
+          "first_verdict_vs_cascade": "baseline_better"
+        }
+      },
+      "K": {
+        "cascade": {
+          "calibration": {
+            "params": [
+              0.03455733,
+              0.70308865,
+              0.99408975
+            ],
+            "calib_para_reuse": 0.74356196,
+            "calib_wrong": 0.0267451,
+            "calib_judge_calls": 0.0764443,
+            "feasible": true
+          },
+          "test": {
+            "all_wrong": 0.01621748,
+            "all_reuse": 0.71329994,
+            "first_wrong": 0.02156514,
+            "first_reuse": 0.67913341,
+            "all_wrong_ci95": [
+              0.00918004,
+              0.02716648
+            ],
+            "first_wrong_ci95": [
+              0.01571793,
+              0.02771084
+            ]
+          },
+          "verdict_vs_cascade": "reference",
+          "first_verdict_vs_cascade": "reference"
+        },
+        "vcache_minilm": {
+          "calibration": {
+            "delta": 0.5,
+            "calib_para_reuse": 0.54730464,
+            "calib_wrong": 0.45377381,
+            "calib_exploration_rate": 0.49909377,
+            "fit_calls": 289991,
+            "seconds": 14.18405509,
+            "feasible": false
+          },
+          "test": {
+            "all_wrong": 0.45721114,
+            "all_reuse": 0.61471739,
+            "first_wrong": 0.16549578,
+            "first_reuse": 0.15019384,
+            "all_wrong_ci95": [
+              0.4108619,
+              0.49630056
+            ],
+            "first_wrong_ci95": [
+              0.15286747,
+              0.17711358
+            ],
+            "fit_calls": 561730,
+            "seconds": 26.48171169
+          },
+          "paired_wrong_minus_cascade_ci95": [
+            0.3940343970908027,
+            0.4812734498584945
+          ],
+          "first_paired_wrong_minus_cascade_ci95": [
+            0.1289325842696629,
+            0.15823946599916563
+          ],
+          "verdict_vs_cascade": "cascade_better",
+          "first_verdict_vs_cascade": "cascade_better"
+        },
+        "krites_minilm": {
+          "calibration": {
+            "params": [
+              0.97742951,
+              0.01462936
+            ],
+            "calib_para_reuse": 0.76724535,
+            "calib_wrong": 0.1095621,
+            "calib_background_judge_calls": 0.56156702,
+            "feasible": true
+          },
+          "test": {
+            "all_wrong": 0.11145383,
+            "all_reuse": 0.78138285,
+            "first_wrong": 0.0,
+            "first_reuse": 0.0,
+            "all_wrong_ci95": [
+              0.08413305,
+              0.14771701
+            ],
+            "first_wrong_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "paired_wrong_minus_cascade_ci95": [
+            0.06885002359860377,
+            0.129444169231676
+          ],
+          "first_paired_wrong_minus_cascade_ci95": [
+            -0.027710843373493978,
+            -0.015717926932880204
+          ],
+          "verdict_vs_cascade": "cascade_better",
+          "first_verdict_vs_cascade": "baseline_better"
+        },
+        "vcache_bge_small": {
+          "calibration": {
+            "delta": 0.5,
+            "calib_para_reuse": 0.63478722,
+            "calib_wrong": 0.54598751,
+            "calib_exploration_rate": 0.4116866,
+            "fit_calls": 326924,
+            "seconds": 12.90350994,
+            "feasible": false
+          },
+          "test": {
+            "all_wrong": 0.54728261,
+            "all_reuse": 0.69824563,
+            "first_wrong": 0.19039573,
+            "first_reuse": 0.17359179,
+            "all_wrong_ci95": [
+              0.50545514,
+              0.57998132
+            ],
+            "first_wrong_ci95": [
+              0.17732719,
+              0.20160451
+            ],
+            "fit_calls": 637764,
+            "seconds": 23.99841258
+          },
+          "paired_wrong_minus_cascade_ci95": [
+            0.4857554126532144,
+            0.5665370334060671
+          ],
+          "first_paired_wrong_minus_cascade_ci95": [
+            0.15303250849102373,
+            0.18290783210731287
+          ],
+          "verdict_vs_cascade": "cascade_better",
+          "first_verdict_vs_cascade": "cascade_better"
+        },
+        "krites_bge_small": {
+          "calibration": {
+            "params": [
+              0.9482539,
+              0.04385719
+            ],
+            "calib_para_reuse": 0.70935425,
+            "calib_wrong": 0.09972027,
+            "calib_background_judge_calls": 0.59368156,
+            "feasible": true
+          },
+          "test": {
+            "all_wrong": 0.09865089,
+            "all_reuse": 0.7620576,
+            "first_wrong": 0.00511338,
+            "first_reuse": 0.03990878,
+            "all_wrong_ci95": [
+              0.07194433,
+              0.13430957
+            ],
+            "first_wrong_ci95": [
+              0.0023753,
+              0.00838112
+            ]
+          },
+          "paired_wrong_minus_cascade_ci95": [
+            0.05730584549845786,
+            0.1158634485130633
+          ],
+          "first_paired_wrong_minus_cascade_ci95": [
+            -0.022644927536231884,
+            -0.010799632352941176
+          ],
+          "verdict_vs_cascade": "cascade_better",
+          "first_verdict_vs_cascade": "baseline_better"
+        }
+      },
+      "KT": {
+        "cascade": {
+          "calibration": {
+            "params": [
+              0.02519385,
+              0.98662159,
+              0.00411209
+            ],
+            "calib_para_reuse": 0.70102874,
+            "calib_wrong": 0.03218814,
+            "calib_judge_calls": 0.18331865,
+            "feasible": true
+          },
+          "test": {
+            "all_wrong": 0.02576807,
+            "all_reuse": 0.64396597,
+            "first_wrong": 0.03312583,
+            "first_reuse": 0.63397948,
+            "all_wrong_ci95": [
+              0.01656182,
+              0.03837785
+            ],
+            "first_wrong_ci95": [
+              0.02625622,
+              0.0405464
+            ]
+          },
+          "verdict_vs_cascade": "reference",
+          "first_verdict_vs_cascade": "reference"
+        },
+        "vcache_minilm": {
+          "calibration": {
+            "delta": 0.5,
+            "calib_para_reuse": 0.55409814,
+            "calib_wrong": 0.41000353,
+            "calib_exploration_rate": 0.52042375,
+            "fit_calls": 284674,
+            "seconds": 5.16263713,
+            "feasible": false
+          },
+          "test": {
+            "all_wrong": 0.41826928,
+            "all_reuse": 0.57630515,
+            "first_wrong": 0.1524233,
+            "first_reuse": 0.13582668,
+            "all_wrong_ci95": [
+              0.37954364,
+              0.45827328
+            ],
+            "first_wrong_ci95": [
+              0.14240535,
+              0.16241667
+            ],
+            "fit_calls": 536634,
+            "seconds": 5.4007469
+          },
+          "paired_wrong_minus_cascade_ci95": [
+            0.353806408515152,
+            0.43313087101433984
+          ],
+          "first_paired_wrong_minus_cascade_ci95": [
+            0.1050943396226415,
+            0.13270788912579956
+          ],
+          "verdict_vs_cascade": "cascade_better",
+          "first_verdict_vs_cascade": "cascade_better"
+        },
+        "krites_minilm": {
+          "calibration": {
+            "params": [
+              0.92782217,
+              0.00893426
+            ],
+            "calib_para_reuse": 0.70016909,
+            "calib_wrong": 0.07862946,
+            "calib_background_judge_calls": 0.60952801,
+            "feasible": true
+          },
+          "test": {
+            "all_wrong": 0.09910182,
+            "all_reuse": 0.66839892,
+            "first_wrong": 0.00066696,
+            "first_reuse": 0.0018244,
+            "all_wrong_ci95": [
+              0.07110118,
+              0.13365277
+            ],
+            "first_wrong_ci95": [
+              0.0,
+              0.00157233
+            ]
+          },
+          "paired_wrong_minus_cascade_ci95": [
+            0.04738884688102009,
+            0.1067970234044304
+          ],
+          "first_paired_wrong_minus_cascade_ci95": [
+            -0.03977272727272727,
+            -0.025484889490302212
+          ],
+          "verdict_vs_cascade": "cascade_better",
+          "first_verdict_vs_cascade": "baseline_better"
+        },
+        "vcache_bge_small": {
+          "calibration": {
+            "delta": 0.5,
+            "calib_para_reuse": 0.58373328,
+            "calib_wrong": 0.48062646,
+            "calib_exploration_rate": 0.47179568,
+            "fit_calls": 304214,
+            "seconds": 5.70181118,
+            "feasible": false
+          },
+          "test": {
+            "all_wrong": 0.46836361,
+            "all_reuse": 0.64577017,
+            "first_wrong": 0.17132059,
+            "first_reuse": 0.15708096,
+            "all_wrong_ci95": [
+              0.43163361,
+              0.50583242
+            ],
+            "first_wrong_ci95": [
+              0.16020942,
+              0.18182559
+            ],
+            "fit_calls": 589973,
+            "seconds": 5.38099169
+          },
+          "paired_wrong_minus_cascade_ci95": [
+            0.4051095267717637,
+            0.48246683044788446
+          ],
+          "first_paired_wrong_minus_cascade_ci95": [
+            0.12238317757009345,
+            0.15186582809224317
+          ],
+          "verdict_vs_cascade": "cascade_better",
+          "first_verdict_vs_cascade": "cascade_better"
+        },
+        "krites_bge_small": {
+          "calibration": {
+            "params": [
+              0.95982975,
+              0.00893426
+            ],
+            "calib_para_reuse": 0.70016909,
+            "calib_wrong": 0.07862946,
+            "calib_background_judge_calls": 0.60952801,
+            "feasible": true
+          },
+          "test": {
+            "all_wrong": 0.09859255,
+            "all_reuse": 0.66262885,
+            "first_wrong": 0.0,
+            "first_reuse": 0.00022805,
+            "all_wrong_ci95": [
+              0.07086324,
+              0.13315651
+            ],
+            "first_wrong_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "paired_wrong_minus_cascade_ci95": [
+            0.04677319321727412,
+            0.10604171289953943
+          ],
+          "first_paired_wrong_minus_cascade_ci95": [
+            -0.040546400693842154,
+            -0.026256224535989137
+          ],
+          "verdict_vs_cascade": "cascade_better",
+          "first_verdict_vs_cascade": "baseline_better"
+        }
+      }
+    },
+    "ambig": {
+      "clean": {
+        "cascade": {
+          "calibration": {
+            "params": [
+              0.99304419,
+              0.99864691,
+              0.9960822
+            ],
+            "calib_para_reuse": 0.71565032,
+            "calib_wrong": 0.00043782,
+            "calib_judge_calls": 0.09301479,
+            "feasible": true
+          },
+          "test": {
+            "all_wrong": 0.00280313,
+            "all_reuse": 0.67646553,
+            "first_wrong": 0.00219202,
+            "first_reuse": 0.69103522,
+            "all_wrong_ci95": [
+              0.00039759,
+              0.00604172
+            ],
+            "first_wrong_ci95": [
+              0.00065217,
+              0.00434405
+            ]
+          },
+          "verdict_vs_cascade": "reference",
+          "first_verdict_vs_cascade": "reference"
+        },
+        "vcache_minilm": {
+          "calibration": {
+            "delta": 0.5,
+            "calib_para_reuse": 0.69084299,
+            "calib_wrong": 0.4999282,
+            "calib_exploration_rate": 0.44956726,
+            "fit_calls": 203990,
+            "seconds": 3.78420117,
+            "feasible": false
+          },
+          "test": {
+            "all_wrong": 0.4991008,
+            "all_reuse": 0.66758563,
+            "first_wrong": 0.28250767,
+            "first_reuse": 0.24130203,
+            "all_wrong_ci95": [
+              0.46210872,
+              0.53156963
+            ],
+            "first_wrong_ci95": [
+              0.26417212,
+              0.29970137
+            ],
+            "fit_calls": 463484,
+            "seconds": 4.51612387
+          },
+          "paired_wrong_minus_cascade_ci95": [
+            0.45906468162271685,
+            0.5289294233671081
+          ],
+          "first_paired_wrong_minus_cascade_ci95": [
+            0.2614670380687094,
+            0.2975041597337771
+          ],
+          "verdict_vs_cascade": "cascade_better",
+          "first_verdict_vs_cascade": "cascade_better"
+        },
+        "krites_minilm": {
+          "calibration": {
+            "params": [
+              0.9944973,
+              1.0
+            ],
+            "calib_para_reuse": 0.74035125,
+            "calib_wrong": 0.00155119,
+            "calib_background_judge_calls": 0.80537685,
+            "feasible": true
+          },
+          "test": {
+            "all_wrong": 0.00221866,
+            "all_reuse": 0.66715616,
+            "first_wrong": 0.00087681,
+            "first_reuse": 0.0,
+            "all_wrong_ci95": [
+              0.00066556,
+              0.00424225
+            ],
+            "first_wrong_ci95": [
+              0.0,
+              0.00235073
+            ]
+          },
+          "paired_wrong_minus_cascade_ci95": [
+            -0.0031116052102448883,
+            0.0011596227732107527
+          ],
+          "first_paired_wrong_minus_cascade_ci95": [
+            -0.0032392410920869964,
+            0.0004589261128958237
+          ],
+          "verdict_vs_cascade": "inconclusive",
+          "first_verdict_vs_cascade": "inconclusive"
+        },
+        "vcache_bge_small": {
+          "calibration": {
+            "delta": 0.5,
+            "calib_para_reuse": 0.78070412,
+            "calib_wrong": 0.5859604,
+            "calib_exploration_rate": 0.36521818,
+            "fit_calls": 230247,
+            "seconds": 3.64730482,
+            "feasible": true
+          },
+          "test": {
+            "all_wrong": 0.5569902,
+            "all_reuse": 0.71663652,
+            "first_wrong": 0.31157387,
+            "first_reuse": 0.28367129,
+            "all_wrong_ci95": [
+              0.52751372,
+              0.58067779
+            ],
+            "first_wrong_ci95": [
+              0.29839757,
+              0.32303642
+            ],
+            "fit_calls": 509702,
+            "seconds": 4.21817703
+          },
+          "paired_wrong_minus_cascade_ci95": [
+            0.5238215310823509,
+            0.5784508181420842
+          ],
+          "first_paired_wrong_minus_cascade_ci95": [
+            0.2955278930382665,
+            0.3210609037328094
+          ],
+          "verdict_vs_cascade": "cascade_better",
+          "first_verdict_vs_cascade": "cascade_better"
+        },
+        "krites_bge_small": {
+          "calibration": {
+            "params": [
+              0.99560958,
+              1.0
+            ],
+            "calib_para_reuse": 0.74035125,
+            "calib_wrong": 0.00155119,
+            "calib_background_judge_calls": 0.80537685,
+            "feasible": true
+          },
+          "test": {
+            "all_wrong": 0.00219615,
+            "all_reuse": 0.66715616,
+            "first_wrong": 0.0004384,
+            "first_reuse": 0.0,
+            "all_wrong_ci95": [
+              0.00066556,
+              0.00418932
+            ],
+            "first_wrong_ci95": [
+              0.0,
+              0.00142586
+            ]
+          },
+          "paired_wrong_minus_cascade_ci95": [
+            -0.003133537457226966,
+            0.0011021237266523557
+          ],
+          "first_paired_wrong_minus_cascade_ci95": [
+            -0.0035494557501183155,
+            -0.00042105263157894734
+          ],
+          "verdict_vs_cascade": "inconclusive",
+          "first_verdict_vs_cascade": "baseline_better"
+        }
+      },
+      "K": {
+        "cascade": {
+          "calibration": {
+            "params": [
+              0.00577077,
+              0.99286735,
+              0.9692513
+            ],
+            "calib_para_reuse": 0.71557657,
+            "calib_wrong": 0.00149066,
+            "calib_judge_calls": 0.17503426,
+            "feasible": true
+          },
+          "test": {
+            "all_wrong": 0.00525559,
+            "all_reuse": 0.58132851,
+            "first_wrong": 0.00394564,
+            "first_reuse": 0.58697972,
+            "all_wrong_ci95": [
+              0.00037563,
+              0.01252846
+            ],
+            "first_wrong_ci95": [
+              0.00110816,
+              0.007564
+            ]
+          },
+          "verdict_vs_cascade": "reference",
+          "first_verdict_vs_cascade": "reference"
+        },
+        "vcache_minilm": {
+          "calibration": {
+            "delta": 0.5,
+            "calib_para_reuse": 0.73585222,
+            "calib_wrong": 0.50292965,
+            "calib_exploration_rate": 0.43629643,
+            "fit_calls": 212434,
+            "seconds": 3.30729938,
+            "feasible": true
+          },
+          "test": {
+            "all_wrong": 0.50217012,
+            "all_reuse": 0.69248773,
+            "first_wrong": 0.28465585,
+            "first_reuse": 0.25613661,
+            "all_wrong_ci95": [
+              0.46717098,
+              0.52989648
+            ],
+            "first_wrong_ci95": [
+              0.26782334,
+              0.30047578
+            ],
+            "fit_calls": 486498,
+            "seconds": 4.30944333
+          },
+          "paired_wrong_minus_cascade_ci95": [
+            0.45996187035712616,
+            0.5267402423219949
+          ],
+          "first_paired_wrong_minus_cascade_ci95": [
+            0.26307541625857006,
+            0.2970889708897089
+          ],
+          "verdict_vs_cascade": "cascade_better",
+          "first_verdict_vs_cascade": "cascade_better"
+        },
+        "krites_minilm": {
+          "calibration": {
+            "params": [
+              0.96072119,
+              0.52304084
+            ],
+            "calib_para_reuse": 0.7263274,
+            "calib_wrong": 0.00961031,
+            "calib_background_judge_calls": 0.80236206,
+            "feasible": true
+          },
+          "test": {
+            "all_wrong": 0.02934186,
+            "all_reuse": 0.65351671,
+            "first_wrong": 0.00065761,
+            "first_reuse": 0.00053362,
+            "all_wrong_ci95": [
+              0.01461305,
+              0.05045896
+            ],
+            "first_wrong_ci95": [
+              0.0,
+              0.00184928
+            ]
+          },
+          "paired_wrong_minus_cascade_ci95": [
+            0.011129495092106086,
+            0.043865356691126664
+          ],
+          "first_paired_wrong_minus_cascade_ci95": [
+            -0.006993006993006994,
+            -0.0001969279243796767
+          ],
+          "verdict_vs_cascade": "cascade_better",
+          "first_verdict_vs_cascade": "baseline_better"
+        },
+        "vcache_bge_small": {
+          "calibration": {
+            "delta": 0.5,
+            "calib_para_reuse": 0.78219001,
+            "calib_wrong": 0.57753795,
+            "calib_exploration_rate": 0.36987378,
+            "fit_calls": 228491,
+            "seconds": 3.5013007,
+            "feasible": true
+          },
+          "test": {
+            "all_wrong": 0.57420855,
+            "all_reuse": 0.74610292,
+            "first_wrong": 0.3208242,
+            "first_reuse": 0.28996798,
+            "all_wrong_ci95": [
+              0.54648394,
+              0.59789493
+            ],
+            "first_wrong_ci95": [
+              0.30853715,
+              0.33207709
+            ],
+            "fit_calls": 523169,
+            "seconds": 3.89586199
+          },
+          "paired_wrong_minus_cascade_ci95": [
+            0.5395536092651542,
+            0.5938451425872836
+          ],
+          "first_paired_wrong_minus_cascade_ci95": [
+            0.3035273368606702,
+            0.3290707587382779
+          ],
+          "verdict_vs_cascade": "cascade_better",
+          "first_verdict_vs_cascade": "cascade_better"
+        },
+        "krites_bge_small": {
+          "calibration": {
+            "params": [
+              0.96167445,
+              0.52304084
+            ],
+            "calib_para_reuse": 0.7263274,
+            "calib_wrong": 0.00961031,
+            "calib_background_judge_calls": 0.80236206,
+            "feasible": true
+          },
+          "test": {
+            "all_wrong": 0.02931935,
+            "all_reuse": 0.65494415,
+            "first_wrong": 0.0002192,
+            "first_reuse": 0.01013874,
+            "all_wrong_ci95": [
+              0.01456958,
+              0.05042447
+            ],
+            "first_wrong_ci95": [
+              0.0,
+              0.00070555
+            ]
+          },
+          "paired_wrong_minus_cascade_ci95": [
+            0.011119895810433916,
+            0.04376390161467149
+          ],
+          "first_paired_wrong_minus_cascade_ci95": [
+            -0.0074090704984283795,
+            -0.00106928999144568
+          ],
+          "verdict_vs_cascade": "cascade_better",
+          "first_verdict_vs_cascade": "baseline_better"
+        }
+      },
+      "KT": {
+        "cascade": {
+          "calibration": {
+            "params": [
+              0.01752767,
+              0.98604387,
+              0.06063207
+            ],
+            "calib_para_reuse": 0.70338728,
+            "calib_wrong": 0.01009113,
+            "calib_judge_calls": 0.12809592,
+            "feasible": true
+          },
+          "test": {
+            "all_wrong": 0.01620364,
+            "all_reuse": 0.64594506,
+            "first_wrong": 0.01249452,
+            "first_reuse": 0.5981857,
+            "all_wrong_ci95": [
+              0.0043653,
+              0.03578844
+            ],
+            "first_wrong_ci95": [
+              0.0066728,
+              0.0198394
+            ]
+          },
+          "verdict_vs_cascade": "reference",
+          "first_verdict_vs_cascade": "reference"
+        },
+        "vcache_minilm": {
+          "calibration": {
+            "delta": 0.5,
+            "calib_para_reuse": 0.65602469,
+            "calib_wrong": 0.46893063,
+            "calib_exploration_rate": 0.48245222,
+            "fit_calls": 203516,
+            "seconds": 3.41853716,
+            "feasible": false
+          },
+          "test": {
+            "all_wrong": 0.45158294,
+            "all_reuse": 0.63801089,
+            "first_wrong": 0.2643139,
+            "first_reuse": 0.22817503,
+            "all_wrong_ci95": [
+              0.41783235,
+              0.48744394
+            ],
+            "first_wrong_ci95": [
+              0.2497793,
+              0.27757046
+            ],
+            "fit_calls": 453593,
+            "seconds": 4.65716134
+          },
+          "paired_wrong_minus_cascade_ci95": [
+            0.3955687214511603,
+            0.47581052174459965
+          ],
+          "first_paired_wrong_minus_cascade_ci95": [
+            0.23411192214111926,
+            0.26734509271822704
+          ],
+          "verdict_vs_cascade": "cascade_better",
+          "first_verdict_vs_cascade": "cascade_better"
+        },
+        "krites_minilm": {
+          "calibration": {
+            "params": [
+              0.92023993,
+              0.01129341
+            ],
+            "calib_para_reuse": 0.71297104,
+            "calib_wrong": 0.02794373,
+            "calib_background_judge_calls": 0.79423729,
+            "feasible": true
+          },
+          "test": {
+            "all_wrong": 0.0444712,
+            "all_reuse": 0.69900343,
+            "first_wrong": 0.00131521,
+            "first_reuse": 0.00213447,
+            "all_wrong_ci95": [
+              0.02680222,
+              0.06676116
+            ],
+            "first_wrong_ci95": [
+              0.0,
+              0.00322165
+            ]
+          },
+          "paired_wrong_minus_cascade_ci95": [
+            0.01223856636455839,
+            0.050027648530581996
+          ],
+          "first_paired_wrong_minus_cascade_ci95": [
+            -0.018568665377176014,
+            -0.005284926470588236
+          ],
+          "verdict_vs_cascade": "cascade_better",
+          "first_verdict_vs_cascade": "baseline_better"
+        },
+        "vcache_bge_small": {
+          "calibration": {
+            "delta": 0.5,
+            "calib_para_reuse": 0.69532252,
+            "calib_wrong": 0.52273348,
+            "calib_exploration_rate": 0.43287054,
+            "fit_calls": 214441,
+            "seconds": 3.69167201,
+            "feasible": false
+          },
+          "test": {
+            "all_wrong": 0.51244689,
+            "all_reuse": 0.6842345,
+            "first_wrong": 0.29373082,
+            "first_reuse": 0.25400213,
+            "all_wrong_ci95": [
+              0.48567588,
+              0.53998593
+            ],
+            "first_wrong_ci95": [
+              0.27901338,
+              0.30688393
+            ],
+            "fit_calls": 486658,
+            "seconds": 4.35606655
+          },
+          "paired_wrong_minus_cascade_ci95": [
+            0.4613342283652712,
+            0.5294525324247972
+          ],
+          "first_paired_wrong_minus_cascade_ci95": [
+            0.2644948064211521,
+            0.2965136804942631
+          ],
+          "verdict_vs_cascade": "cascade_better",
+          "first_verdict_vs_cascade": "cascade_better"
+        },
+        "krites_bge_small": {
+          "calibration": {
+            "params": [
+              0.94585192,
+              0.01129341
+            ],
+            "calib_para_reuse": 0.71297104,
+            "calib_wrong": 0.02794373,
+            "calib_background_judge_calls": 0.79423729,
+            "feasible": true
+          },
+          "test": {
+            "all_wrong": 0.04431806,
+            "all_reuse": 0.69874856,
+            "first_wrong": 0.0,
+            "first_reuse": 0.00106724,
+            "all_wrong_ci95": [
+              0.02668596,
+              0.06657976
+            ],
+            "first_wrong_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "paired_wrong_minus_cascade_ci95": [
+            0.012039373465338177,
+            0.049888649779323016
+          ],
+          "first_paired_wrong_minus_cascade_ci95": [
+            -0.01983939537080775,
+            -0.006672802577082375
+          ],
+          "verdict_vs_cascade": "cascade_better",
+          "first_verdict_vs_cascade": "baseline_better"
+        }
+      }
+    }
+  },
+  "validation": {
+    "asqa": {
+      "items": 13650,
+      "calibration_items": 4767,
+      "test_items": 8883,
+      "calibration_requests_per_seed": 95340,
+      "test_requests_per_seed": 177660,
+      "unique_keys": 9931,
+      "clean": {
+        "seconds": 736.863
+      },
+      "K": {
+        "seconds": 700.226
+      },
+      "KT": {
+        "seconds": 141.449
+      }
+    },
+    "ambig": {
+      "items": 9209,
+      "calibration_items": 2773,
+      "test_items": 6436,
+      "calibration_requests_per_seed": 55460,
+      "test_requests_per_seed": 128720,
+      "unique_keys": 4071,
+      "clean": {
+        "seconds": 98.07
+      },
+      "K": {
+        "seconds": 90.079
+      },
+      "KT": {
+        "seconds": 94.507
+      }
+    }
+  }
+}

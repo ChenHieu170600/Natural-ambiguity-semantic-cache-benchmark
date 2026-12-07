@@ -1,0 +1,135 @@
+{
+ "KT": {
+  "nli": {
+   "carry_over": {
+    "theta": 0.9946,
+    "test_para_accept": 0.227,
+    "test_unsafe": 0.0041
+   },
+   "recalibrated": {
+    "theta": 0.0277,
+    "test_para_accept": 0.696,
+    "test_unsafe": 0.0861,
+    "ci95": [
+     0.062,
+     0.1123
+    ]
+   }
+  },
+  "laya": {
+   "carry_over": {
+    "theta": 0.9076,
+    "test_para_accept": 0.2373,
+    "test_unsafe": 0.0301
+   },
+   "recalibrated": {
+    "theta": 0.7391,
+    "test_para_accept": 0.7087,
+    "test_unsafe": 0.1988,
+    "ci95": [
+     0.1607,
+     0.2393
+    ]
+   }
+  },
+  "xenc": {
+   "carry_over": {
+    "theta": 0.9997,
+    "test_para_accept": 0.0024,
+    "test_unsafe": 0.002
+   },
+   "recalibrated": {
+    "theta": 0.6212,
+    "test_para_accept": 0.6659,
+    "test_unsafe": 0.2719,
+    "ci95": [
+     0.22,
+     0.3304
+    ]
+   }
+  },
+  "cos": {
+   "carry_over": {
+    "theta": 0.8974,
+    "test_para_accept": 0.0151,
+    "test_unsafe": 0.0034
+   },
+   "recalibrated": {
+    "theta": 0.6538,
+    "test_para_accept": 0.6643,
+    "test_unsafe": 0.4515,
+    "ci95": [
+     0.3896,
+     0.5165
+    ]
+   }
+  }
+ },
+ "K": {
+  "nli": {
+   "carry_over": {
+    "theta": 0.9946,
+    "test_para_accept": 0.2627,
+    "test_unsafe": 0.0027
+   },
+   "recalibrated": {
+    "theta": 0.0411,
+    "test_para_accept": 0.6952,
+    "test_unsafe": 0.0362,
+    "ci95": [
+     0.0238,
+     0.0518
+    ]
+   }
+  },
+  "laya": {
+   "carry_over": {
+    "theta": 0.9076,
+    "test_para_accept": 0.3119,
+    "test_unsafe": 0.0191
+   },
+   "recalibrated": {
+    "theta": 0.8226,
+    "test_para_accept": 0.6968,
+    "test_unsafe": 0.097,
+    "ci95": [
+     0.0721,
+     0.1243
+    ]
+   }
+  },
+  "xenc": {
+   "carry_over": {
+    "theta": 0.9997,
+    "test_para_accept": 0.0143,
+    "test_unsafe": 0.0041
+   },
+   "recalibrated": {
+    "theta": 0.8901,
+    "test_para_accept": 0.6913,
+    "test_unsafe": 0.2029,
+    "ci95": [
+     0.1567,
+     0.254
+    ]
+   }
+  },
+  "cos": {
+   "carry_over": {
+    "theta": 0.8974,
+    "test_para_accept": 0.1881,
+    "test_unsafe": 0.0751
+   },
+   "recalibrated": {
+    "theta": 0.8222,
+    "test_para_accept": 0.6214,
+    "test_unsafe": 0.3627,
+    "ci95": [
+     0.3022,
+     0.4283
+    ]
+   }
+  }
+ },
+ "decision": "PARTIAL"
+}

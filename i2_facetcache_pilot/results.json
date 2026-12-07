@@ -1,0 +1,264 @@
+{
+ "llm_calls": {
+  "write_time_sibling_calls": 976,
+  "judge_calls_if_every_candidate_judged": 4269
+ },
+ "sibling_stats": {
+  "mean_siblings": 4.998975409836065,
+  "entries_with_no_sibling": 0,
+  "paraphrases_generated": 1921
+ },
+ "sentence-transformers/all-MiniLM-L6-v2": {
+  "by_target": {
+   "0.5": {
+    "cosine": {
+     "threshold": 0.9286,
+     "calib_para_accept": 0.501,
+     "target_reached": true,
+     "test_para_accept": 0.414,
+     "test_unsafe": 0.271
+    },
+    "facetcache": {
+     "threshold": 0.912,
+     "calib_para_accept": 0.501,
+     "target_reached": true,
+     "test_para_accept": 0.394,
+     "test_unsafe": 0.209
+    },
+    "facetcache+pos": {
+     "threshold": 0.9144,
+     "calib_para_accept": 0.501,
+     "target_reached": true,
+     "test_para_accept": 0.4,
+     "test_unsafe": 0.203
+    },
+    "pos_only": {
+     "threshold": 0.9301,
+     "calib_para_accept": 0.501,
+     "target_reached": true,
+     "test_para_accept": 0.425,
+     "test_unsafe": 0.265
+    },
+    "judge": {
+     "threshold": 0.9276,
+     "calib_para_accept": 0.501,
+     "target_reached": true,
+     "test_para_accept": 0.411,
+     "test_unsafe": 0.035
+    }
+   },
+   "0.7": {
+    "cosine": {
+     "threshold": 0.9075,
+     "calib_para_accept": 0.7,
+     "target_reached": true,
+     "test_para_accept": 0.58,
+     "test_unsafe": 0.384
+    },
+    "facetcache": {
+     "threshold": -9.0,
+     "calib_para_accept": 0.663,
+     "target_reached": false,
+     "test_para_accept": 0.637,
+     "test_unsafe": 0.48
+    },
+    "facetcache+pos": {
+     "threshold": -9.0,
+     "calib_para_accept": 0.689,
+     "target_reached": false,
+     "test_para_accept": 0.658,
+     "test_unsafe": 0.485
+    },
+    "pos_only": {
+     "threshold": 0.9102,
+     "calib_para_accept": 0.7,
+     "target_reached": true,
+     "test_para_accept": 0.584,
+     "test_unsafe": 0.37
+    },
+    "judge": {
+     "threshold": 0.9041,
+     "calib_para_accept": 0.7,
+     "target_reached": true,
+     "test_para_accept": 0.6,
+     "test_unsafe": 0.056
+    }
+   },
+   "0.9": {
+    "cosine": {
+     "threshold": 0.8595,
+     "calib_para_accept": 0.901,
+     "target_reached": true,
+     "test_para_accept": 0.838,
+     "test_unsafe": 0.609
+    },
+    "facetcache": {
+     "threshold": -9.0,
+     "calib_para_accept": 0.663,
+     "target_reached": false,
+     "test_para_accept": 0.637,
+     "test_unsafe": 0.48
+    },
+    "facetcache+pos": {
+     "threshold": -9.0,
+     "calib_para_accept": 0.689,
+     "target_reached": false,
+     "test_para_accept": 0.658,
+     "test_unsafe": 0.485
+    },
+    "pos_only": {
+     "threshold": 0.8664,
+     "calib_para_accept": 0.901,
+     "target_reached": true,
+     "test_para_accept": 0.825,
+     "test_unsafe": 0.582
+    },
+    "judge": {
+     "threshold": 0.8253,
+     "calib_para_accept": 0.901,
+     "target_reached": true,
+     "test_para_accept": 0.88,
+     "test_unsafe": 0.108
+    }
+   }
+  },
+  "primary": {
+   "relative_reduction": -0.252,
+   "ci95": [
+    -0.508,
+    -0.053
+   ],
+   "sibling_recall": 0.514,
+   "n_test_facet_pairs": 1580,
+   "n_test_paraphrases": 1274,
+   "n_test_aids": 195
+  }
+ },
+ "BAAI/bge-small-en-v1.5": {
+  "by_target": {
+   "0.5": {
+    "cosine": {
+     "threshold": 0.9481,
+     "calib_para_accept": 0.501,
+     "target_reached": true,
+     "test_para_accept": 0.411,
+     "test_unsafe": 0.135
+    },
+    "facetcache": {
+     "threshold": 0.9303,
+     "calib_para_accept": 0.501,
+     "target_reached": true,
+     "test_para_accept": 0.441,
+     "test_unsafe": 0.128
+    },
+    "facetcache+pos": {
+     "threshold": 0.9324,
+     "calib_para_accept": 0.501,
+     "target_reached": true,
+     "test_para_accept": 0.44,
+     "test_unsafe": 0.124
+    },
+    "pos_only": {
+     "threshold": 0.9497,
+     "calib_para_accept": 0.501,
+     "target_reached": true,
+     "test_para_accept": 0.418,
+     "test_unsafe": 0.129
+    },
+    "judge": {
+     "threshold": 0.947,
+     "calib_para_accept": 0.501,
+     "target_reached": true,
+     "test_para_accept": 0.418,
+     "test_unsafe": 0.032
+    }
+   },
+   "0.7": {
+    "cosine": {
+     "threshold": 0.9275,
+     "calib_para_accept": 0.7,
+     "target_reached": true,
+     "test_para_accept": 0.601,
+     "test_unsafe": 0.222
+    },
+    "facetcache": {
+     "threshold": 0.8052,
+     "calib_para_accept": 0.7,
+     "target_reached": true,
+     "test_para_accept": 0.667,
+     "test_unsafe": 0.428
+    },
+    "facetcache+pos": {
+     "threshold": 0.8617,
+     "calib_para_accept": 0.7,
+     "target_reached": true,
+     "test_para_accept": 0.648,
+     "test_unsafe": 0.335
+    },
+    "pos_only": {
+     "threshold": 0.9286,
+     "calib_para_accept": 0.7,
+     "target_reached": true,
+     "test_para_accept": 0.62,
+     "test_unsafe": 0.22
+    },
+    "judge": {
+     "threshold": 0.9252,
+     "calib_para_accept": 0.7,
+     "target_reached": true,
+     "test_para_accept": 0.604,
+     "test_unsafe": 0.056
+    }
+   },
+   "0.9": {
+    "cosine": {
+     "threshold": 0.8922,
+     "calib_para_accept": 0.901,
+     "target_reached": true,
+     "test_para_accept": 0.827,
+     "test_unsafe": 0.423
+    },
+    "facetcache": {
+     "threshold": -9.0,
+     "calib_para_accept": 0.7,
+     "target_reached": false,
+     "test_para_accept": 0.673,
+     "test_unsafe": 0.465
+    },
+    "facetcache+pos": {
+     "threshold": -9.0,
+     "calib_para_accept": 0.714,
+     "target_reached": false,
+     "test_para_accept": 0.683,
+     "test_unsafe": 0.473
+    },
+    "pos_only": {
+     "threshold": 0.8939,
+     "calib_para_accept": 0.901,
+     "target_reached": true,
+     "test_para_accept": 0.829,
+     "test_unsafe": 0.422
+    },
+    "judge": {
+     "threshold": 0.877,
+     "calib_para_accept": 0.901,
+     "target_reached": true,
+     "test_para_accept": 0.841,
+     "test_unsafe": 0.085
+    }
+   }
+  },
+  "primary": {
+   "relative_reduction": -0.931,
+   "ci95": [
+    -1.527,
+    -0.474
+   ],
+   "sibling_recall": 0.531,
+   "n_test_facet_pairs": 1580,
+   "n_test_paraphrases": 1274,
+   "n_test_aids": 195
+  }
+ },
+ "decision": "UNCLEAR: FacetCache cannot reach 70% paraphrase acceptance (siblings block paraphrases)"
+}

@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "conditions_checked": 6,
+  "cosine_arrays": 12,
+  "grounded_arrays": 6,
+  "decision_arrays": 45,
+  "cascade_exact_match": true,
+  "finite_scores": true
+}

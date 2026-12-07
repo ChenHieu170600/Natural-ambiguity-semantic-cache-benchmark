@@ -1,0 +1,308 @@
+{
+ "llm_calls": {
+  "write_time_sibling_calls": 988,
+  "judge_calls_if_every_candidate_judged": 4324
+ },
+ "sibling_stats": {
+  "mean_siblings_generated": 4.9645748987854255,
+  "mean_siblings_kept": 2.88663967611336,
+  "filter_calls": 4905,
+  "entries_with_no_kept_sibling": 165,
+  "paraphrases_generated": 1950
+ },
+ "sentence-transformers/all-MiniLM-L6-v2": {
+  "by_target": {
+   "0.5": {
+    "cosine": {
+     "threshold": 0.9247,
+     "calib_para_accept": 0.5,
+     "target_reached": true,
+     "test_para_accept": 0.468,
+     "test_unsafe": 0.262
+    },
+    "facetcache": {
+     "threshold": 0.9232,
+     "calib_para_accept": 0.5,
+     "target_reached": true,
+     "test_para_accept": 0.473,
+     "test_unsafe": 0.183
+    },
+    "facetcache_unfiltered": {
+     "threshold": 0.8924,
+     "calib_para_accept": 0.5,
+     "target_reached": true,
+     "test_para_accept": 0.493,
+     "test_unsafe": 0.208
+    },
+    "facetcache+pos": {
+     "threshold": 0.9238,
+     "calib_para_accept": 0.5,
+     "target_reached": true,
+     "test_para_accept": 0.49,
+     "test_unsafe": 0.187
+    },
+    "pos_only": {
+     "threshold": 0.9252,
+     "calib_para_accept": 0.5,
+     "target_reached": true,
+     "test_para_accept": 0.487,
+     "test_unsafe": 0.267
+    },
+    "judge": {
+     "threshold": 0.9241,
+     "calib_para_accept": 0.5,
+     "target_reached": true,
+     "test_para_accept": 0.467,
+     "test_unsafe": 0.035
+    }
+   },
+   "0.7": {
+    "cosine": {
+     "threshold": 0.8974,
+     "calib_para_accept": 0.7,
+     "target_reached": true,
+     "test_para_accept": 0.69,
+     "test_unsafe": 0.393
+    },
+    "facetcache": {
+     "threshold": 0.893,
+     "calib_para_accept": 0.7,
+     "target_reached": true,
+     "test_para_accept": 0.675,
+     "test_unsafe": 0.294
+    },
+    "facetcache_unfiltered": {
+     "threshold": -9.0,
+     "calib_para_accept": 0.654,
+     "target_reached": false,
+     "test_para_accept": 0.666,
+     "test_unsafe": 0.465
+    },
+    "facetcache+pos": {
+     "threshold": 0.8961,
+     "calib_para_accept": 0.7,
+     "target_reached": true,
+     "test_para_accept": 0.684,
+     "test_unsafe": 0.285
+    },
+    "pos_only": {
+     "threshold": 0.8999,
+     "calib_para_accept": 0.7,
+     "target_reached": true,
+     "test_para_accept": 0.681,
+     "test_unsafe": 0.391
+    },
+    "judge": {
+     "threshold": 0.8958,
+     "calib_para_accept": 0.7,
+     "target_reached": true,
+     "test_para_accept": 0.679,
+     "test_unsafe": 0.057
+    }
+   },
+   "0.9": {
+    "cosine": {
+     "threshold": 0.8528,
+     "calib_para_accept": 0.9,
+     "target_reached": true,
+     "test_para_accept": 0.867,
+     "test_unsafe": 0.59
+    },
+    "facetcache": {
+     "threshold": 0.7849,
+     "calib_para_accept": 0.9,
+     "target_reached": true,
+     "test_para_accept": 0.894,
+     "test_unsafe": 0.538
+    },
+    "facetcache_unfiltered": {
+     "threshold": -9.0,
+     "calib_para_accept": 0.654,
+     "target_reached": false,
+     "test_para_accept": 0.666,
+     "test_unsafe": 0.465
+    },
+    "facetcache+pos": {
+     "threshold": 0.8162,
+     "calib_para_accept": 0.9,
+     "target_reached": true,
+     "test_para_accept": 0.889,
+     "test_unsafe": 0.495
+    },
+    "pos_only": {
+     "threshold": 0.8561,
+     "calib_para_accept": 0.9,
+     "target_reached": true,
+     "test_para_accept": 0.867,
+     "test_unsafe": 0.585
+    },
+    "judge": {
+     "threshold": 0.8368,
+     "calib_para_accept": 0.9,
+     "target_reached": true,
+     "test_para_accept": 0.876,
+     "test_unsafe": 0.087
+    }
+   }
+  },
+  "primary": {
+   "relative_reduction": 0.252,
+   "ci95": [
+    0.169,
+    0.333
+   ],
+   "sibling_recall": 0.341,
+   "n_test_facet_pairs": 1464,
+   "n_test_paraphrases": 1260,
+   "n_test_aids": 195
+  }
+ },
+ "BAAI/bge-small-en-v1.5": {
+  "by_target": {
+   "0.5": {
+    "cosine": {
+     "threshold": 0.9458,
+     "calib_para_accept": 0.5,
+     "target_reached": true,
+     "test_para_accept": 0.412,
+     "test_unsafe": 0.126
+    },
+    "facetcache": {
+     "threshold": 0.9444,
+     "calib_para_accept": 0.5,
+     "target_reached": true,
+     "test_para_accept": 0.425,
+     "test_unsafe": 0.107
+    },
+    "facetcache_unfiltered": {
+     "threshold": 0.921,
+     "calib_para_accept": 0.5,
+     "target_reached": true,
+     "test_para_accept": 0.463,
+     "test_unsafe": 0.148
+    },
+    "facetcache+pos": {
+     "threshold": 0.9448,
+     "calib_para_accept": 0.5,
+     "target_reached": true,
+     "test_para_accept": 0.437,
+     "test_unsafe": 0.109
+    },
+    "pos_only": {
+     "threshold": 0.9461,
+     "calib_para_accept": 0.5,
+     "target_reached": true,
+     "test_para_accept": 0.421,
+     "test_unsafe": 0.13
+    },
+    "judge": {
+     "threshold": 0.9447,
+     "calib_para_accept": 0.5,
+     "target_reached": true,
+     "test_para_accept": 0.424,
+     "test_unsafe": 0.026
+    }
+   },
+   "0.7": {
+    "cosine": {
+     "threshold": 0.9216,
+     "calib_para_accept": 0.7,
+     "target_reached": true,
+     "test_para_accept": 0.646,
+     "test_unsafe": 0.24
+    },
+    "facetcache": {
+     "threshold": 0.9202,
+     "calib_para_accept": 0.7,
+     "target_reached": true,
+     "test_para_accept": 0.634,
+     "test_unsafe": 0.195
+    },
+    "facetcache_unfiltered": {
+     "threshold": -9.0,
+     "calib_para_accept": 0.686,
+     "target_reached": false,
+     "test_para_accept": 0.69,
+     "test_unsafe": 0.48
+    },
+    "facetcache+pos": {
+     "threshold": 0.9207,
+     "calib_para_accept": 0.7,
+     "target_reached": true,
+     "test_para_accept": 0.653,
+     "test_unsafe": 0.194
+    },
+    "pos_only": {
+     "threshold": 0.9229,
+     "calib_para_accept": 0.7,
+     "target_reached": true,
+     "test_para_accept": 0.657,
+     "test_unsafe": 0.241
+    },
+    "judge": {
+     "threshold": 0.9194,
+     "calib_para_accept": 0.7,
+     "target_reached": true,
+     "test_para_accept": 0.648,
+     "test_unsafe": 0.047
+    }
+   },
+   "0.9": {
+    "cosine": {
+     "threshold": 0.8807,
+     "calib_para_accept": 0.9,
+     "target_reached": true,
+     "test_para_accept": 0.875,
+     "test_unsafe": 0.467
+    },
+    "facetcache": {
+     "threshold": 0.866,
+     "calib_para_accept": 0.9,
+     "target_reached": true,
+     "test_para_accept": 0.871,
+     "test_unsafe": 0.395
+    },
+    "facetcache_unfiltered": {
+     "threshold": -9.0,
+     "calib_para_accept": 0.686,
+     "target_reached": false,
+     "test_para_accept": 0.69,
+     "test_unsafe": 0.48
+    },
+    "facetcache+pos": {
+     "threshold": 0.871,
+     "calib_para_accept": 0.9,
+     "target_reached": true,
+     "test_para_accept": 0.881,
+     "test_unsafe": 0.374
+    },
+    "pos_only": {
+     "threshold": 0.8859,
+     "calib_para_accept": 0.9,
+     "target_reached": true,
+     "test_para_accept": 0.867,
+     "test_unsafe": 0.43
+    },
+    "judge": {
+     "threshold": 0.8687,
+     "calib_para_accept": 0.9,
+     "target_reached": true,
+     "test_para_accept": 0.883,
+     "test_unsafe": 0.081
+    }
+   }
+  },
+  "primary": {
+   "relative_reduction": 0.19,
+   "ci95": [
+    0.116,
+    0.267
+   ],
+   "sibling_recall": 0.33,
+   "n_test_facet_pairs": 1464,
+   "n_test_paraphrases": 1260,
+   "n_test_aids": 195
+  }
+ },
+ "decision": "UNCLEAR"
+}

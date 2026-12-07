@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "smoke": false,
+  "limit": null,
+  "counts": {
+    "asqa": {
+      "items": 13650,
+      "paraphrases": 6666,
+      "answers": 3382
+    },
+    "ambig": {
+      "items": 9209,
+      "paraphrases": 2705,
+      "answers": 1381
+    }
+  }
+}

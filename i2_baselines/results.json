@@ -1,0 +1,810 @@
+{
+  "methods": {
+    "asqa": {
+      "clean": {
+        "nli": {
+          "wrong": 0.0058,
+          "ci95": [
+            0.0028,
+            0.0093
+          ],
+          "para_reuse": 0.6878,
+          "paired_wrong_minus_cascade_ci95": [
+            -0.0009,
+            0.0042
+          ],
+          "verdict_vs_cascade": "inconclusive"
+        },
+        "judge": {
+          "wrong": 0.0058,
+          "ci95": [
+            0.0035,
+            0.0084
+          ],
+          "para_reuse": 0.7225,
+          "paired_wrong_minus_cascade_ci95": [
+            -0.0009,
+            0.0041
+          ],
+          "verdict_vs_cascade": "inconclusive"
+        },
+        "cascade": {
+          "wrong": 0.0042,
+          "ci95": [
+            0.002,
+            0.0068
+          ],
+          "para_reuse": 0.7168,
+          "judge_calls": 0.2107,
+          "thresholds": [
+            0.168571,
+            0.998314,
+            1.0
+          ]
+        },
+        "cosine_minilm": {
+          "wrong": 0.4326,
+          "ci95": [
+            0.3942,
+            0.4712
+          ],
+          "para_reuse": 0.6951,
+          "threshold": 0.89757,
+          "paired_wrong_minus_cascade_ci95": [
+            0.39,
+            0.4668
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "krites_minilm": {
+          "wrong": 0.4326,
+          "ci95": [
+            0.3942,
+            0.4712
+          ],
+          "para_reuse": 0.6951,
+          "static_threshold": 0.89757,
+          "verifier_threshold": 1.0,
+          "background_judge_calls": 0.4378,
+          "promoted_current_requests": 0,
+          "paired_wrong_minus_cascade_ci95": [
+            0.39,
+            0.4668
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "vcache_minilm": {
+          "status": "infeasible",
+          "max_calibration_para_reuse": 0.0106,
+          "delta_at_max_reuse": 0.5,
+          "calibration_policy_cpu_ms_per_request": 0.069,
+          "note": "no test estimate because no preregistered operating point met 70%"
+        },
+        "cosine_bge_small": {
+          "wrong": 0.269,
+          "ci95": [
+            0.2384,
+            0.2999
+          ],
+          "para_reuse": 0.6958,
+          "threshold": 0.9203,
+          "paired_wrong_minus_cascade_ci95": [
+            0.2343,
+            0.2961
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "krites_bge_small": {
+          "wrong": 0.269,
+          "ci95": [
+            0.2384,
+            0.2999
+          ],
+          "para_reuse": 0.6958,
+          "static_threshold": 0.9203,
+          "verifier_threshold": 1.0,
+          "background_judge_calls": 0.5203,
+          "promoted_current_requests": 0,
+          "paired_wrong_minus_cascade_ci95": [
+            0.2343,
+            0.2961
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "vcache_bge_small": {
+          "status": "infeasible",
+          "max_calibration_para_reuse": 0.0111,
+          "delta_at_max_reuse": 0.5,
+          "calibration_policy_cpu_ms_per_request": 0.0698,
+          "note": "no test estimate because no preregistered operating point met 70%"
+        },
+        "groundedcache": {
+          "wrong": 0.438,
+          "ci95": [
+            0.4,
+            0.4763
+          ],
+          "para_reuse": 0.7003,
+          "thresholds": [
+            0.896647,
+            0.0,
+            0.0
+          ],
+          "bm25_calls": 2,
+          "lexical_support_checks": 1,
+          "paired_wrong_minus_cascade_ci95": [
+            0.3952,
+            0.4722
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        }
+      },
+      "K": {
+        "nli": {
+          "wrong": 0.0305,
+          "ci95": [
+            0.0234,
+            0.038
+          ],
+          "para_reuse": 0.6985,
+          "paired_wrong_minus_cascade_ci95": [
+            0.005,
+            0.0147
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "judge": {
+          "wrong": 0.0636,
+          "ci95": [
+            0.0524,
+            0.0761
+          ],
+          "para_reuse": 0.7311,
+          "paired_wrong_minus_cascade_ci95": [
+            0.0338,
+            0.0528
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "cascade": {
+          "wrong": 0.0207,
+          "ci95": [
+            0.0155,
+            0.027
+          ],
+          "para_reuse": 0.7033,
+          "judge_calls": 0.212,
+          "thresholds": [
+            0.003177,
+            0.967425,
+            0.962305
+          ]
+        },
+        "cosine_minilm": {
+          "wrong": 0.4142,
+          "ci95": [
+            0.3776,
+            0.4491
+          ],
+          "para_reuse": 0.6926,
+          "threshold": 0.813942,
+          "paired_wrong_minus_cascade_ci95": [
+            0.3571,
+            0.4288
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "krites_minilm": {
+          "wrong": 0.4142,
+          "ci95": [
+            0.3776,
+            0.4491
+          ],
+          "para_reuse": 0.6926,
+          "static_threshold": 0.813942,
+          "verifier_threshold": 0.338958,
+          "background_judge_calls": 0.4484,
+          "promoted_current_requests": 0,
+          "paired_wrong_minus_cascade_ci95": [
+            0.3571,
+            0.4288
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "vcache_minilm": {
+          "status": "infeasible",
+          "max_calibration_para_reuse": 0.0107,
+          "delta_at_max_reuse": 0.5,
+          "calibration_policy_cpu_ms_per_request": 0.0696,
+          "note": "no test estimate because no preregistered operating point met 70%"
+        },
+        "cosine_bge_small": {
+          "wrong": 0.2872,
+          "ci95": [
+            0.2579,
+            0.3194
+          ],
+          "para_reuse": 0.7056,
+          "threshold": 0.863233,
+          "paired_wrong_minus_cascade_ci95": [
+            0.2387,
+            0.2975
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "krites_bge_small": {
+          "wrong": 0.2872,
+          "ci95": [
+            0.2579,
+            0.3194
+          ],
+          "para_reuse": 0.7056,
+          "static_threshold": 0.863233,
+          "verifier_threshold": 0.338958,
+          "background_judge_calls": 0.5062,
+          "promoted_current_requests": 0,
+          "paired_wrong_minus_cascade_ci95": [
+            0.2387,
+            0.2975
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "vcache_bge_small": {
+          "status": "infeasible",
+          "max_calibration_para_reuse": 0.011,
+          "delta_at_max_reuse": 0.5,
+          "calibration_policy_cpu_ms_per_request": 0.0729,
+          "note": "no test estimate because no preregistered operating point met 70%"
+        },
+        "groundedcache": {
+          "wrong": 0.4146,
+          "ci95": [
+            0.3783,
+            0.4496
+          ],
+          "para_reuse": 0.6935,
+          "thresholds": [
+            0.813734,
+            0.0,
+            0.0
+          ],
+          "bm25_calls": 2,
+          "lexical_support_checks": 1,
+          "paired_wrong_minus_cascade_ci95": [
+            0.3579,
+            0.4292
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        }
+      },
+      "KT": {
+        "nli": {
+          "wrong": 0.0687,
+          "ci95": [
+            0.0572,
+            0.0811
+          ],
+          "para_reuse": 0.6914,
+          "paired_wrong_minus_cascade_ci95": [
+            0.0125,
+            0.0284
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "judge": {
+          "wrong": 0.0858,
+          "ci95": [
+            0.0727,
+            0.0996
+          ],
+          "para_reuse": 0.7236,
+          "paired_wrong_minus_cascade_ci95": [
+            0.0268,
+            0.0485
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "cascade": {
+          "wrong": 0.0485,
+          "ci95": [
+            0.0391,
+            0.058
+          ],
+          "para_reuse": 0.7019,
+          "judge_calls": 0.2209,
+          "thresholds": [
+            0.009047,
+            0.980218,
+            0.00193
+          ]
+        },
+        "cosine_minilm": {
+          "wrong": 0.4815,
+          "ci95": [
+            0.451,
+            0.5125
+          ],
+          "para_reuse": 0.7047,
+          "threshold": 0.649967,
+          "paired_wrong_minus_cascade_ci95": [
+            0.4034,
+            0.4645
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "krites_minilm": {
+          "wrong": 0.4815,
+          "ci95": [
+            0.451,
+            0.5125
+          ],
+          "para_reuse": 0.7047,
+          "static_threshold": 0.649967,
+          "verifier_threshold": 0.023225,
+          "background_judge_calls": 0.4083,
+          "promoted_current_requests": 0,
+          "paired_wrong_minus_cascade_ci95": [
+            0.4034,
+            0.4645
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "vcache_minilm": {
+          "status": "infeasible",
+          "max_calibration_para_reuse": 0.0099,
+          "delta_at_max_reuse": 0.5,
+          "calibration_policy_cpu_ms_per_request": 0.0645,
+          "note": "no test estimate because no preregistered operating point met 70%"
+        },
+        "cosine_bge_small": {
+          "wrong": 0.3757,
+          "ci95": [
+            0.3467,
+            0.4048
+          ],
+          "para_reuse": 0.7088,
+          "threshold": 0.764239,
+          "paired_wrong_minus_cascade_ci95": [
+            0.3004,
+            0.3559
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "krites_bge_small": {
+          "wrong": 0.3757,
+          "ci95": [
+            0.3467,
+            0.4048
+          ],
+          "para_reuse": 0.7088,
+          "static_threshold": 0.764239,
+          "verifier_threshold": 0.023225,
+          "background_judge_calls": 0.4599,
+          "promoted_current_requests": 0,
+          "paired_wrong_minus_cascade_ci95": [
+            0.3004,
+            0.3559
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "vcache_bge_small": {
+          "status": "infeasible",
+          "max_calibration_para_reuse": 0.01,
+          "delta_at_max_reuse": 0.5,
+          "calibration_policy_cpu_ms_per_request": 0.0692,
+          "note": "no test estimate because no preregistered operating point met 70%"
+        },
+        "groundedcache": {
+          "wrong": 0.5011,
+          "ci95": [
+            0.4706,
+            0.5329
+          ],
+          "para_reuse": 0.7204,
+          "thresholds": [
+            0.643741,
+            0.0,
+            0.0
+          ],
+          "bm25_calls": 2,
+          "lexical_support_checks": 1,
+          "paired_wrong_minus_cascade_ci95": [
+            0.4223,
+            0.4843
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        }
+      }
+    },
+    "ambig": {
+      "clean": {
+        "nli": {
+          "wrong": 0.0031,
+          "ci95": [
+            0.0005,
+            0.0061
+          ],
+          "para_reuse": 0.6697,
+          "paired_wrong_minus_cascade_ci95": [
+            -0.0004,
+            0.0025
+          ],
+          "verdict_vs_cascade": "inconclusive"
+        },
+        "judge": {
+          "wrong": 0.0024,
+          "ci95": [
+            0.0009,
+            0.0044
+          ],
+          "para_reuse": 0.7455,
+          "paired_wrong_minus_cascade_ci95": [
+            -0.0017,
+            0.0021
+          ],
+          "verdict_vs_cascade": "inconclusive"
+        },
+        "cascade": {
+          "wrong": 0.0022,
+          "ci95": [
+            0.0007,
+            0.0043
+          ],
+          "para_reuse": 0.691,
+          "judge_calls": 0.1252,
+          "thresholds": [
+            0.993044,
+            0.998647,
+            0.996082
+          ]
+        },
+        "cosine_minilm": {
+          "wrong": 0.2705,
+          "ci95": [
+            0.2246,
+            0.3199
+          ],
+          "para_reuse": 0.7049,
+          "threshold": 0.897909,
+          "paired_wrong_minus_cascade_ci95": [
+            0.2224,
+            0.3176
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "krites_minilm": {
+          "wrong": 0.2705,
+          "ci95": [
+            0.2246,
+            0.3199
+          ],
+          "para_reuse": 0.7049,
+          "static_threshold": 0.897909,
+          "verifier_threshold": 1.0,
+          "background_judge_calls": 0.603,
+          "promoted_current_requests": 0,
+          "paired_wrong_minus_cascade_ci95": [
+            0.2224,
+            0.3176
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "vcache_minilm": {
+          "status": "infeasible",
+          "max_calibration_para_reuse": 0.1261,
+          "delta_at_max_reuse": 0.5,
+          "calibration_policy_cpu_ms_per_request": 0.7547,
+          "note": "no test estimate because no preregistered operating point met 70%"
+        },
+        "cosine_bge_small": {
+          "wrong": 0.1232,
+          "ci95": [
+            0.0986,
+            0.1488
+          ],
+          "para_reuse": 0.7033,
+          "threshold": 0.923366,
+          "paired_wrong_minus_cascade_ci95": [
+            0.0965,
+            0.1468
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "krites_bge_small": {
+          "wrong": 0.1232,
+          "ci95": [
+            0.0986,
+            0.1488
+          ],
+          "para_reuse": 0.7033,
+          "static_threshold": 0.923366,
+          "verifier_threshold": 1.0,
+          "background_judge_calls": 0.7079,
+          "promoted_current_requests": 0,
+          "paired_wrong_minus_cascade_ci95": [
+            0.0965,
+            0.1468
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "vcache_bge_small": {
+          "status": "infeasible",
+          "max_calibration_para_reuse": 0.1341,
+          "delta_at_max_reuse": 0.5,
+          "calibration_policy_cpu_ms_per_request": 0.7808,
+          "note": "no test estimate because no preregistered operating point met 70%"
+        },
+        "groundedcache": {
+          "status": "not_run",
+          "reason": "no licensed paired evidence corpus"
+        }
+      },
+      "K": {
+        "nli": {
+          "wrong": 0.0092,
+          "ci95": [
+            0.0041,
+            0.0162
+          ],
+          "para_reuse": 0.6777,
+          "paired_wrong_minus_cascade_ci95": [
+            -0.0014,
+            0.0057
+          ],
+          "verdict_vs_cascade": "inconclusive"
+        },
+        "judge": {
+          "wrong": 0.0243,
+          "ci95": [
+            0.016,
+            0.0337
+          ],
+          "para_reuse": 0.6718,
+          "paired_wrong_minus_cascade_ci95": [
+            0.0105,
+            0.0248
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "cascade": {
+          "wrong": 0.0072,
+          "ci95": [
+            0.0035,
+            0.0117
+          ],
+          "para_reuse": 0.6665,
+          "judge_calls": 0.1826,
+          "thresholds": [
+            0.005771,
+            0.992867,
+            0.523041
+          ]
+        },
+        "cosine_minilm": {
+          "wrong": 0.3073,
+          "ci95": [
+            0.253,
+            0.367
+          ],
+          "para_reuse": 0.7551,
+          "threshold": 0.807909,
+          "paired_wrong_minus_cascade_ci95": [
+            0.247,
+            0.359
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "krites_minilm": {
+          "wrong": 0.3073,
+          "ci95": [
+            0.253,
+            0.367
+          ],
+          "para_reuse": 0.7551,
+          "static_threshold": 0.807909,
+          "verifier_threshold": 0.6327,
+          "background_judge_calls": 0.5623,
+          "promoted_current_requests": 0,
+          "paired_wrong_minus_cascade_ci95": [
+            0.247,
+            0.359
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "vcache_minilm": {
+          "status": "infeasible",
+          "max_calibration_para_reuse": 0.1312,
+          "delta_at_max_reuse": 0.5,
+          "calibration_policy_cpu_ms_per_request": 0.7619,
+          "note": "no test estimate because no preregistered operating point met 70%"
+        },
+        "cosine_bge_small": {
+          "wrong": 0.1499,
+          "ci95": [
+            0.1183,
+            0.1854
+          ],
+          "para_reuse": 0.7231,
+          "threshold": 0.865029,
+          "paired_wrong_minus_cascade_ci95": [
+            0.1129,
+            0.1774
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "krites_bge_small": {
+          "wrong": 0.1499,
+          "ci95": [
+            0.1183,
+            0.1854
+          ],
+          "para_reuse": 0.7231,
+          "static_threshold": 0.865029,
+          "verifier_threshold": 0.6327,
+          "background_judge_calls": 0.6832,
+          "promoted_current_requests": 0,
+          "paired_wrong_minus_cascade_ci95": [
+            0.1129,
+            0.1774
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "vcache_bge_small": {
+          "status": "infeasible",
+          "max_calibration_para_reuse": 0.1333,
+          "delta_at_max_reuse": 0.5,
+          "calibration_policy_cpu_ms_per_request": 0.7867,
+          "note": "no test estimate because no preregistered operating point met 70%"
+        },
+        "groundedcache": {
+          "status": "not_run",
+          "reason": "no licensed paired evidence corpus"
+        }
+      },
+      "KT": {
+        "nli": {
+          "wrong": 0.0357,
+          "ci95": [
+            0.0247,
+            0.0494
+          ],
+          "para_reuse": 0.6841,
+          "paired_wrong_minus_cascade_ci95": [
+            0.0101,
+            0.0218
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "judge": {
+          "wrong": 0.0432,
+          "ci95": [
+            0.0301,
+            0.0576
+          ],
+          "para_reuse": 0.6958,
+          "paired_wrong_minus_cascade_ci95": [
+            0.0141,
+            0.0341
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "cascade": {
+          "wrong": 0.0199,
+          "ci95": [
+            0.0114,
+            0.0306
+          ],
+          "para_reuse": 0.7038,
+          "judge_calls": 0.1431,
+          "thresholds": [
+            0.005482,
+            0.941132,
+            0.060632
+          ]
+        },
+        "cosine_minilm": {
+          "wrong": 0.4349,
+          "ci95": [
+            0.3831,
+            0.4908
+          ],
+          "para_reuse": 0.7497,
+          "threshold": 0.647951,
+          "paired_wrong_minus_cascade_ci95": [
+            0.363,
+            0.4674
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "krites_minilm": {
+          "wrong": 0.4349,
+          "ci95": [
+            0.3831,
+            0.4908
+          ],
+          "para_reuse": 0.7497,
+          "static_threshold": 0.647951,
+          "verifier_threshold": 0.037806,
+          "background_judge_calls": 0.4734,
+          "promoted_current_requests": 0,
+          "paired_wrong_minus_cascade_ci95": [
+            0.363,
+            0.4674
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "vcache_minilm": {
+          "status": "infeasible",
+          "max_calibration_para_reuse": 0.1213,
+          "delta_at_max_reuse": 0.5,
+          "calibration_policy_cpu_ms_per_request": 0.6923,
+          "note": "no test estimate because no preregistered operating point met 70%"
+        },
+        "cosine_bge_small": {
+          "wrong": 0.3189,
+          "ci95": [
+            0.2728,
+            0.3667
+          ],
+          "para_reuse": 0.7604,
+          "threshold": 0.759985,
+          "paired_wrong_minus_cascade_ci95": [
+            0.2537,
+            0.3433
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "krites_bge_small": {
+          "wrong": 0.3189,
+          "ci95": [
+            0.2728,
+            0.3667
+          ],
+          "para_reuse": 0.7604,
+          "static_threshold": 0.759985,
+          "verifier_threshold": 0.037806,
+          "background_judge_calls": 0.5525,
+          "promoted_current_requests": 0,
+          "paired_wrong_minus_cascade_ci95": [
+            0.2537,
+            0.3433
+          ],
+          "verdict_vs_cascade": "cascade_better"
+        },
+        "vcache_bge_small": {
+          "status": "infeasible",
+          "max_calibration_para_reuse": 0.1254,
+          "delta_at_max_reuse": 0.5,
+          "calibration_policy_cpu_ms_per_request": 0.72,
+          "note": "no test estimate because no preregistered operating point met 70%"
+        },
+        "groundedcache": {
+          "status": "not_run",
+          "reason": "no licensed paired evidence corpus"
+        }
+      }
+    }
+  },
+  "timings": {
+    "embeddings": {
+      "minilm": {
+        "seconds": 82.034,
+        "model": "sentence-transformers/all-MiniLM-L6-v2"
+      },
+      "bge_small": {
+        "seconds": 157.243,
+        "model": "BAAI/bge-small-en-v1.5"
+      }
+    },
+    "grounded": {
+      "documents": 7716,
+      "queries": 29666,
+      "top_k": 5,
+      "retrieval_seconds": 350.675,
+      "support_seconds": 3.212,
+      "support": "paper-default lexical content-token overlap",
+      "failed_nli_attempt_seconds": 1800
+    }
+  },
+  "deviations": []
+}
